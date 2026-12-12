@@ -129,6 +129,8 @@ final class WidgetConfig {
 			'feedback_send' => __( 'Send', 'boltchat-ai' ),
 			'you'           => __( 'You', 'boltchat-ai' ),
 			'chars_left'    => __( 'characters left', 'boltchat-ai' ),
+			'mistakes'      => __( 'AI can make mistakes', 'boltchat-ai' ),
+			'intro'         => __( "I answer from this website's pages and link the pages I used.", 'boltchat-ai' ),
 		);
 	}
 }

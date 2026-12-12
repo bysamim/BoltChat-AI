@@ -11,12 +11,56 @@
 		more: [ 'M12 5h.01', 'M12 12h.01', 'M12 19h.01' ],
 		down: [ 'M6 9l6 6 6-6' ],
 		close: [ 'M6 6l12 12', 'M18 6 6 18' ],
-		send: [ 'M12 19V5', 'M6 11l6-6 6 6' ],
 		arrow: [ 'M5 12h14', 'M13 6l6 6-6 6' ],
-		link: [ 'M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1', 'M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1' ],
-		up: [ 'M7 10v11H3V10z', 'M7 10l4-8a3 3 0 0 1 3 3v4h6a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.6 21H7' ],
-		thumbdown: [ 'M17 14V3h4v11z', 'M17 14l-4 8a3 3 0 0 1-3-3v-4H4a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.4 3H17' ]
+		link: [ 'M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7', 'M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7' ]
 	};
+	var HEART = 'M12 20s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 10c0 5.65-7 10-7 10Z';
+	var CRACK = 'M12 7.4 10.4 11l3 2-1.6 3.6';
+	var PLANE = 'M3.7 20.6 21.2 12.9a1 1 0 0 0 0-1.8L3.7 3.4a.8.8 0 0 0-1.1.95L4.6 11H12a1 1 0 0 1 0 2H4.6l-2 6.65a.8.8 0 0 0 1.1.95Z';
+	// The BoltChat sparkle mark (two four-point stars, purple radial gradient).
+	var LOGO = [
+		[ 'M16.43,32.28l2.05,5.95,2.3-6.66c.48-1.4,1.03-2.67,1.72-3.96.88-1.69,2.19-2.95,3.88-3.82,1.02-.53,2.01-.97,3.1-1.37l7.45-2.76-7.13-2.64c-1.13-.42-2.17-.87-3.24-1.4-1.9-.93-3.34-2.39-4.27-4.3-.68-1.37-1.22-2.73-1.73-4.19l-2.09-6.03-2.52,7.23c-.45,1.29-.98,2.47-1.64,3.64-.75,1.36-1.8,2.41-3.12,3.21-1.16.67-2.33,1.2-3.6,1.67l-7.59,2.81,6.64,2.44c1.27.46,2.45.95,3.65,1.54,2,.95,3.49,2.46,4.44,4.45C15.38,29.46,15.92,30.8,16.43,32.28Z', 18.47, 18.57, 18.52 ],
+		[ 'M33.61,11.75l1.04-2.88c.35-.95,1.06-1.57,2-1.94l2.79-1.06-2.79-1.05c-.98-.38-1.67-1.06-2.05-2.04l-1-2.78c-.36,1.05-.68,2-1.08,2.97-.36.89-1.03,1.5-1.93,1.84l-2.84,1.06,2.95,1.12c.89.34,1.49.99,1.86,1.84L33.61,11.75Z', 33.6, 32.36, 5.86 ]
+	];
+	var logoCount = 0;
+
+	function svgEl( tag, attrs ) {
+		var el = document.createElementNS( SVG_NS, tag );
+		Object.keys( attrs ).forEach( function ( k ) {
+			el.setAttribute( k, attrs[ k ] );
+		} );
+		return el;
+	}
+
+	function logoSvg() {
+		var svg = svgEl( 'svg', { viewBox: '0 0 39.44 38.23', 'aria-hidden': 'true', focusable: 'false' } );
+		var defs = svgEl( 'defs', {} );
+		svg.appendChild( defs );
+		LOGO.forEach( function ( part ) {
+			var id = 'bclogo' + ( ++logoCount );
+			var g = svgEl( 'radialGradient', { id: id, cx: part[ 1 ], cy: part[ 2 ], fx: part[ 1 ], fy: part[ 2 ], r: part[ 3 ], gradientTransform: 'translate(0 38.23) scale(1 -1)', gradientUnits: 'userSpaceOnUse' } );
+			g.appendChild( svgEl( 'stop', { offset: '0', 'stop-color': '#6d28d9' } ) );
+			g.appendChild( svgEl( 'stop', { offset: '1', 'stop-color': '#0f0031' } ) );
+			defs.appendChild( g );
+			svg.appendChild( svgEl( 'path', { d: part[ 0 ], fill: 'url(#' + id + ')' } ) );
+		} );
+		return svg;
+	}
+
+	function heartIcon( broken ) {
+		var svg = svgEl( 'svg', { width: 17, height: 17, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true' } );
+		svg.appendChild( svgEl( 'path', { class: 'heart', d: HEART } ) );
+		if ( broken ) {
+			svg.appendChild( svgEl( 'path', { class: 'crack', d: CRACK } ) );
+		}
+		return svg;
+	}
+
+	function planeIcon() {
+		var svg = svgEl( 'svg', { width: 20, height: 20, viewBox: '0 0 24 24', 'aria-hidden': 'true' } );
+		svg.appendChild( svgEl( 'path', { d: PLANE, fill: 'currentColor' } ) );
+		return svg;
+	}
 
 	function icon( name, size ) {
 		var svg = document.createElementNS( SVG_NS, 'svg' );
@@ -244,10 +288,8 @@
 		var vars = '--bc-primary:' + ( th.primary || '#6D28D9' ) + ';--bc-accent:' + ( th.accent || '#B5EB00' ) + ';--bc-ink:' + ( th.ink || '#0B0B14' ) + ';--bc-radius:' + ( typeof th.radius === 'number' ? th.radius : 22 ) + 'px';
 		this.win.setAttribute( 'style', vars );
 
-		var avatar = h( 'div', { class: 'av' }, [
-			this.cfg.avatar_url ? h( 'img', { src: this.cfg.avatar_url, alt: '', width: 40, height: 40, loading: 'lazy' } ) : icon( th.launcher_icon || 'bolt', 22 ),
-			h( 'span', { class: 'dot', 'aria-hidden': 'true' } )
-		] );
+		var avatar = this.logo( 'av' );
+		avatar.appendChild( h( 'span', { class: 'dot', 'aria-hidden': 'true' } ) );
 
 		this.pop = h( 'div', { class: 'pop', hidden: true, role: 'menu' }, [
 			h( 'button', { type: 'button', role: 'menuitem', onclick: function () {
@@ -264,15 +306,18 @@
 		} }, [ icon( 'reset', 17 ) ] );
 
 		var header = h( 'div', { class: 'hd' }, [
-			avatar,
-			h( 'div', { class: 'who' }, [
-				h( 'div', { class: 'nm', text: name } ),
-				h( 'div', { class: 'st', text: this.s( 'online', 'Website assistant · online' ) } )
+			h( 'div', { class: 'bar' }, [
+				avatar,
+				h( 'div', { class: 'who' }, [
+					h( 'div', { class: 'nm', text: name } ),
+					h( 'div', { class: 'st', text: this.s( 'online', 'Website assistant · online' ) } )
+				] ),
+				h( 'div', { class: 'menu' }, [ this.moreBtn, this.pop ] ),
+				h( 'button', { class: 'ib', type: 'button', 'aria-label': this.s( 'minimise', 'Minimise chat' ), onclick: function () {
+					self.close();
+				} }, [ icon( 'down', 17 ) ] )
 			] ),
-			h( 'div', { class: 'menu' }, [ this.moreBtn, this.pop ] ),
-			h( 'button', { class: 'ib', type: 'button', 'aria-label': this.s( 'minimise', 'Minimise chat' ), onclick: function () {
-				self.close();
-			} }, [ icon( 'down', 17 ) ] )
+			h( 'h2', { class: 'hero', text: this.cfg.welcome || 'Hi! How can I help?' } )
 		] );
 
 		this.list = h( 'div', { class: 'body', 'aria-live': 'polite', 'aria-relevant': 'additions', tabindex: '-1' } );
@@ -286,19 +331,23 @@
 			maxlength: String( ( ( this.cfg.limits || {} ).max_message_length || 1000 ) + 50 )
 		} );
 		this.hp = h( 'input', { class: 'hp', type: 'text', name: 'website', tabindex: '-1', autocomplete: 'off', 'aria-hidden': 'true' } );
-		this.sendBtn = h( 'button', { class: 'send', type: 'submit', 'aria-label': this.s( 'send', 'Send message' ), disabled: true }, [ icon( 'send', 18 ) ] );
-		this.counter = h( 'span', { 'aria-live': 'polite' } );
+		this.sendBtn = h( 'button', { class: 'send', type: 'submit', 'aria-label': this.s( 'send', 'Send message' ), disabled: true }, [ planeIcon() ] );
+		this.counter = h( 'span', { class: 'cnt', 'aria-live': 'polite' } );
 		var left = h( 'span' );
-		var host = this.cfg.site_host || window.location.hostname;
-		left.appendChild( document.createTextNode( host ) );
-		if ( this.cfg.privacy_url ) {
-			left.appendChild( document.createTextNode( ' · ' ) );
-			left.appendChild( h( 'a', { href: this.cfg.privacy_url, title: this.cfg.privacy_notice || '', text: this.s( 'privacy', 'Privacy' ) } ) );
-		}
+		var parts = [];
 		if ( this.cfg.powered_by ) {
-			left.appendChild( document.createTextNode( ' · ' + this.s( 'powered', 'Powered by BoltChat' ) ) );
+			parts.push( document.createTextNode( this.s( 'powered', 'Powered by BoltChat' ) ) );
 		}
-		this.counter.textContent = this.s( 'newline', 'Shift + Enter for a new line' );
+		parts.push( document.createTextNode( this.s( 'mistakes', 'AI can make mistakes' ) ) );
+		if ( this.cfg.privacy_url ) {
+			parts.push( h( 'a', { href: this.cfg.privacy_url, title: this.cfg.privacy_notice || '', text: this.s( 'privacy', 'Privacy' ) } ) );
+		}
+		parts.forEach( function ( part, i ) {
+			if ( i ) {
+				left.appendChild( document.createTextNode( ' · ' ) );
+			}
+			left.appendChild( part );
+		} );
 		var form = h( 'form', { class: 'comp', onsubmit: function ( e ) {
 			e.preventDefault();
 			self.send( self.input.value );
@@ -334,17 +383,23 @@
 		this.root.appendChild( this.win );
 	};
 
+	// The sparkle logo on a circle, or the admin's avatar picture.
+	Widget.prototype.logo = function ( cls ) {
+		var el = h( 'span', { class: 'logo ' + cls + ( this.cfg.avatar_url ? ' has-img' : '' ), 'aria-hidden': 'true' } );
+		el.appendChild( this.cfg.avatar_url ? h( 'img', { src: this.cfg.avatar_url, alt: '', loading: 'lazy' } ) : logoSvg() );
+		return el;
+	};
+
 	Widget.prototype.buildWelcome = function () {
 		var self = this;
 		var wrap = h( 'div', { class: 'row' } );
-		var card = h( 'div', { class: 'welcome' }, [
-			h( 'h2', { text: this.cfg.welcome || 'Hi! How can I help?' } ),
-			this.cfg.intro ? h( 'p', { text: this.cfg.intro } ) : null
-		] );
-		wrap.appendChild( card );
+		wrap.appendChild( h( 'div', { class: 'welcome' }, [
+			h( 'p', { text: this.cfg.intro || this.s( 'intro', "I answer from this website's pages and link the pages I used." ) } )
+		] ) );
+		this.chips = null;
 		var qs = ( this.cfg.suggested || [] ).filter( Boolean );
 		if ( qs.length ) {
-			this.chips = h( 'div', { class: 'row' }, [ h( 'div', { class: 'lbl', text: this.s( 'popular', 'Popular questions' ) } ) ] );
+			this.chips = h( 'div', { class: 'chips' }, [ h( 'div', { class: 'lbl', text: this.s( 'popular', 'Popular questions' ) } ) ] );
 			qs.forEach( function ( q ) {
 				self.chips.appendChild( h( 'button', { class: 'chip', type: 'button', onclick: function () {
 					self.send( q );
@@ -391,10 +446,10 @@
 		this.sendBtn.disabled = this.busy || ! this.input.value.trim() || len > max;
 		if ( len > max * 0.8 ) {
 			this.counter.textContent = ( max - len ) + ' ' + this.s( 'chars_left', 'characters left' );
-			this.counter.className = len > max ? 'over' : '';
+			this.counter.className = 'cnt' + ( len > max ? ' over' : '' );
 		} else {
-			this.counter.textContent = this.s( 'newline', 'Shift + Enter for a new line' );
-			this.counter.className = '';
+			this.counter.textContent = '';
+			this.counter.className = 'cnt';
 		}
 	};
 
@@ -494,9 +549,10 @@
 	};
 
 	Widget.prototype.hideChips = function () {
-		if ( this.chips ) {
-			this.chips.hidden = true;
+		if ( this.welcome ) {
+			this.welcome.hidden = true;
 		}
+		this.win.classList.add( 'started' );
 		this.input.placeholder = this.s( 'followup', 'Ask a follow-up…' );
 	};
 
@@ -513,6 +569,7 @@
 		}
 		var body = h( 'div', { class: 'msg' } );
 		body.appendChild( markdown( m.content, hosts ) );
+		this.hideChips();
 		var sources = ( m.sources || [] ).filter( function ( s ) {
 			return s && s.title;
 		} );
@@ -520,7 +577,7 @@
 			var wrap = h( 'div', { class: 'srcs', 'aria-label': this.s( 'sources', 'Sources' ) } );
 			sources.forEach( function ( s, i ) {
 				var u = s.url ? safeUrl( s.url, hosts ) : null;
-				var chip = u ? h( 'a', { class: 'src', href: u.href, rel: 'noopener', target: u.hostname === window.location.hostname ? null : '_blank' }, [ icon( 'link', 12 ), h( 'span', { text: s.title } ) ] ) : h( 'span', { class: 'src' }, [ h( 'span', { text: s.title } ) ] );
+				var chip = u ? h( 'a', { class: 'src', href: u.href, rel: 'noopener', target: u.hostname === window.location.hostname ? null : '_blank' }, [ icon( 'link', 12 ), h( 'span', { text: s.title } ) ] ) : h( 'span', { class: 'src' }, [ icon( 'link', 12 ), h( 'span', { text: s.title } ) ] );
 				if ( i >= 3 ) {
 					chip.hidden = true;
 				}
@@ -537,10 +594,11 @@
 			}
 			body.appendChild( wrap );
 		}
-		var meta = h( 'div', { class: 'meta' }, [ h( 'span', { class: 'ts', text: ( this.cfg.name || 'Bot' ) + ' · ' + time( m.created_at ) } ) ] );
-		var row = h( 'div', { class: 'row bot' }, [ body, meta ] );
+		var meta = h( 'div', { class: 'meta' }, [ h( 'span', { class: 'ts', text: time( m.created_at ) } ) ] );
+		var col = h( 'div', { class: 'col' }, [ body, meta ] );
+		var row = h( 'div', { class: 'row bot' }, [ this.logo( 'bav' ), col ] );
 		if ( m.id ) {
-			this.feedback( m.id, meta, row );
+			this.feedback( m.id, meta, col );
 		}
 		this.list.appendChild( row );
 		return row;
@@ -548,8 +606,8 @@
 
 	Widget.prototype.feedback = function ( id, meta, row ) {
 		var self = this;
-		var up = h( 'button', { class: 'fb', type: 'button', 'aria-label': this.s( 'helpful', 'Helpful' ), 'aria-pressed': 'false' }, [ icon( 'up', 14 ) ] );
-		var down = h( 'button', { class: 'fb', type: 'button', 'aria-label': this.s( 'not_helpful', 'Not helpful' ), 'aria-pressed': 'false' }, [ icon( 'thumbdown', 14 ) ] );
+		var up = h( 'button', { class: 'fb up', type: 'button', title: this.s( 'helpful', 'Helpful' ), 'aria-label': this.s( 'helpful', 'Helpful' ), 'aria-pressed': 'false' }, [ heartIcon( false ) ] );
+		var down = h( 'button', { class: 'fb down', type: 'button', title: this.s( 'not_helpful', 'Not helpful' ), 'aria-label': this.s( 'not_helpful', 'Not helpful' ), 'aria-pressed': 'false' }, [ heartIcon( true ) ] );
 		var thanks = h( 'span', { class: 'ts' } );
 		function sendRating( rating, comment ) {
 			up.setAttribute( 'aria-pressed', rating === 1 ? 'true' : 'false' );
@@ -602,6 +660,7 @@
 			this.autosize();
 		}
 		var typing = h( 'div', { class: 'row bot' }, [
+			this.logo( 'bav' ),
 			h( 'div', { class: 'msg typing', role: 'status', 'aria-label': ( this.cfg.name || '' ) + ' ' + this.s( 'typing', 'is typing' ) }, [ h( 'i' ), h( 'i' ), h( 'i' ) ] )
 		] );
 		this.list.appendChild( typing );
@@ -636,7 +695,7 @@
 		} ).catch( function ( e ) {
 			typing.remove();
 			var msg = navigator.onLine === false ? self.s( 'offline', "You're offline." ) : ( e.message && e.message !== 'error' && e.message !== 'Failed to fetch' ? e.message : self.s( 'error', 'Something went wrong. Please try again.' ) );
-			var bubble = h( 'div', { class: 'row bot err' }, [ h( 'div', { class: 'msg', role: 'alert' }, [
+			var bubble = h( 'div', { class: 'row bot err' }, [ self.logo( 'bav' ), h( 'div', { class: 'msg', role: 'alert' }, [
 				h( 'div', { text: msg } ),
 				e.code === 'invalid_request' || e.code === 'forbidden' ? null : h( 'button', { class: 'retry', type: 'button', text: self.s( 'retry', 'Try again' ), onclick: function () {
 					bubble.remove();
@@ -657,6 +716,7 @@
 		}
 		this.welcome = this.buildWelcome();
 		this.list.appendChild( this.welcome );
+		this.win.classList.remove( 'started' );
 		this.input.placeholder = this.s( 'placeholder', 'Ask a question…' );
 	};
 

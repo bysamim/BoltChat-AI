@@ -72,7 +72,7 @@ final class Sanitizer {
 			$enums = array(
 				'position'      => array( 'right', 'left' ),
 				'size'          => array( 'small', 'medium', 'large' ),
-				'launcher_icon' => array( 'bolt', 'chat', 'question' ),
+				'launcher_icon' => array( 'sparkle', 'bolt', 'chat', 'question' ),
 				'header'        => array( 'solid', 'light' ),
 			);
 			foreach ( $enums as $key => $allowed ) {

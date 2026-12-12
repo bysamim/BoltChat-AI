@@ -4,7 +4,7 @@ Tags: chatbot, ai, gemini, support, faq
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 0.1.3
+Stable tag: 0.1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -43,6 +43,11 @@ No. The chat talks to the REST API with no cookies on the public routes and send
 The visitor's question, recent turns of the same conversation and the matching snippets of your own public content. Nothing else about the visitor is sent.
 
 == Changelog ==
+
+= 0.1.4 =
+* New chat widget look: sparkle logo on a circle, "Ask Bolt" launcher pill, a large greeting in the header before the first message, starter questions as full-width buttons.
+* Answers show a small logo avatar, sources as simple grey links with a link icon, and heart / broken-heart feedback (red and black when chosen).
+* Paper-plane send button; the footer no longer shows the site address.
 
 = 0.1.3 =
 * Fix: questions like "starting price for memberships" picked other products' prices. Search now matches singular and plural words and ranks chunks by how many of the question's words they contain, merged with keyword matches.

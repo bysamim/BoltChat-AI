@@ -974,7 +974,7 @@
 				position: select( a.position, [ [ 'right', __( 'Bottom right', 'boltchat-ai' ) ], [ 'left', __( 'Bottom left', 'boltchat-ai' ) ] ] ),
 				size: select( a.size, [ [ 'small', __( 'Small', 'boltchat-ai' ) ], [ 'medium', __( 'Medium', 'boltchat-ai' ) ], [ 'large', __( 'Large', 'boltchat-ai' ) ] ] ),
 				radius: input( a.radius, { type: 'range', min: 0, max: 28 } ),
-				launcher_icon: select( a.launcher_icon, [ [ 'bolt', __( 'Bolt', 'boltchat-ai' ) ], [ 'chat', __( 'Chat bubble', 'boltchat-ai' ) ], [ 'question', __( 'Question mark', 'boltchat-ai' ) ] ] ),
+				launcher_icon: select( a.launcher_icon, [ [ 'sparkle', __( 'BoltChat logo', 'boltchat-ai' ) ], [ 'chat', __( 'Chat bubble', 'boltchat-ai' ) ], [ 'question', __( 'Question mark', 'boltchat-ai' ) ] ] ),
 				header: select( a.header, [ [ 'solid', __( 'Dark', 'boltchat-ai' ) ], [ 'light', __( 'Light', 'boltchat-ai' ) ] ] ),
 				suggested: textarea( lines( a.suggested ), { rows: 4, placeholder: __( 'What do you sell?', 'boltchat-ai' ) } ),
 				powered_by: checkbox( a.powered_by ),
