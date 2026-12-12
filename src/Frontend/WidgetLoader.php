@@ -98,6 +98,8 @@ final class WidgetLoader {
 			'position' => (string) $look['position'],
 			'icon'     => (string) $look['launcher_icon'],
 			'label'    => __( 'Open chat', 'boltchat-ai' ),
+			/* translators: %s: assistant name, e.g. Bolt. */
+			'cta'      => sprintf( __( 'Ask %s', 'boltchat-ai' ), (string) $look['name'] ),
 			'preview'  => 'everyone' !== $settings['visibility'],
 		);
 		if ( is_user_logged_in() ) {

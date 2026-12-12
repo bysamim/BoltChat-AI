@@ -31,7 +31,7 @@ return array(
 			'position'        => 'right',
 			'size'            => 'medium',
 			'radius'          => 20,
-			'launcher_icon'   => 'bolt',
+			'launcher_icon'   => 'sparkle',
 			'header'          => 'solid',
 			'suggested'       => array(),
 			'powered_by'      => true,
