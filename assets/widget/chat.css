@@ -59,8 +59,11 @@
 .logo.has-img { padding: 0 !important; }
 
 /* Header: tall with the greeting before the first message, compact after. */
-.hd { position: relative; flex: none; background: var(--bc-ink); color: #fff; padding: 20px 16px 18px; }
-.bc.light .hd { background: #fff; color: var(--bc-ink); border-bottom: 1px solid var(--bc-line); }
+.hd { position: relative; z-index: 1; flex: none; background: var(--bc-ink); color: #fff; padding: 20px 16px 18px; }
+/* Wave edge under the header, same shape as the StackBolt offer bar. */
+.hd::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 8px; pointer-events: none; background: var(--bc-ink); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='10' viewBox='0 0 40 10' preserveAspectRatio='none'%3E%3Cpath d='M0 0H40V3C35 3 30 10 20 10S5 3 0 3Z'/%3E%3C/svg%3E") 0 0 / 20px 8px repeat-x; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='10' viewBox='0 0 40 10' preserveAspectRatio='none'%3E%3Cpath d='M0 0H40V3C35 3 30 10 20 10S5 3 0 3Z'/%3E%3C/svg%3E") 0 0 / 20px 8px repeat-x; }
+.bc.light .hd::after { background: #fff; }
+.bc.light .hd { background: #fff; color: var(--bc-ink); }
 .bar { display: flex; align-items: center; gap: 12px; }
 .av { position: relative; width: 40px; height: 40px; padding: 6px; }
 .bc.light .av { background: var(--bc-lilac); }
@@ -81,12 +84,9 @@
 .ib:focus-visible, button:focus-visible, a:focus-visible, textarea:focus-visible { outline: 3px solid var(--bc-accent); outline-offset: 2px; }
 
 /* Body */
-.body { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 16px 14px; display: flex; flex-direction: column; gap: 12px; background: var(--bc-surface); }
+.body { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 22px 14px 16px; display: flex; flex-direction: column; gap: 12px; background: var(--bc-surface); }
 /* Before the first message the header colour runs 40px into the body and the intro card overlaps it. */
-.bc:not(.started) .body { padding-top: 0; background: linear-gradient(var(--bc-ink) 0, var(--bc-ink) 40px, var(--bc-surface) 40px) local; }
-.bc.light:not(.started) .body { background: linear-gradient(#fff 0, #fff 40px, var(--bc-surface) 40px) local; }
-.bc.light:not(.started) .hd { border-bottom: 0; }
-.welcome { position: relative; margin-top: 4px; background: #fff; border: 1px solid var(--bc-line); border-radius: 18px; padding: 14px 16px; box-shadow: 0 8px 20px -14px rgba(11, 11, 20, .3); font-size: 14px; line-height: 1.5; color: var(--bc-ink); }
+.welcome { position: relative; margin-top: 0; background: #fff; border: 1px solid var(--bc-line); border-radius: 18px; padding: 14px 16px; box-shadow: 0 8px 20px -14px rgba(11, 11, 20, .3); font-size: 14px; line-height: 1.5; color: var(--bc-ink); }
 .welcome p { margin: 0; }
 .lbl { font-size: 12px; color: var(--bc-muted); font-weight: 600; margin: 6px 2px 0; }
 .chips { display: flex; flex-direction: column; gap: 8px; }

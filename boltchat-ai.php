@@ -3,7 +3,7 @@
  * Plugin Name:       BoltChat AI
  * Plugin URI:        https://stackbolt.net/boltchat
  * Description:       A grounded AI support assistant that answers visitors from your own site content, using your own AI provider key.
- * Version:           0.1.4
+ * Version:           0.1.5
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Author:            StackBolt
@@ -23,7 +23,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'BOLTCHAT_VERSION', '0.1.4' );
+define( 'BOLTCHAT_VERSION', '0.1.5' );
 define( 'BOLTCHAT_FILE', __FILE__ );
 define( 'BOLTCHAT_DIR', plugin_dir_path( __FILE__ ) );
 define( 'BOLTCHAT_URL', plugin_dir_url( __FILE__ ) );
