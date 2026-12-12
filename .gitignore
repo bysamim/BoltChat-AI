@@ -1,0 +1,12 @@
+/vendor/
+/vendor-prefixed/
+/node_modules/
+/build/
+/assets/dist/
+.phpunit.cache/
+*.zip
+.DS_Store
+.phpunit.result.cache
+.env
+.env.*
+*.log

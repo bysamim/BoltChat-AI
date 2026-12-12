@@ -1,0 +1,26 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  php:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        php: ['8.1', '8.2', '8.3', '8.4']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: sodium, dom, mbstring
+      - run: composer install --no-interaction --prefer-dist
+      - run: find src config templates boltchat-ai.php uninstall.php -name '*.php' -print0 | xargs -0 -n1 php -l
+      - run: composer test
+      - run: composer lint
+        continue-on-error: true
+      - run: composer analyse
+        continue-on-error: true
+  js:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: for f in assets/widget/*.js assets/admin/*.js; do node --check "$f"; done

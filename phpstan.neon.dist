@@ -1,0 +1,15 @@
+includes:
+	- vendor/szepeviktor/phpstan-wordpress/extension.neon
+parameters:
+	level: 5
+	paths:
+		- src
+		- boltchat-ai.php
+	bootstrapFiles:
+		- tests/phpstan-bootstrap.php
+	scanDirectories:
+		- vendor-prefixed
+	excludePaths:
+		analyseAndScan:
+			- src/Core/CliCommand.php
+	reportUnmatchedIgnoredErrors: false

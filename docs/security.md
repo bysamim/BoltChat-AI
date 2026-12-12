@@ -1,0 +1,10 @@
+# Security notes
+
+* **API key**: read from `BOLTCHAT_GEMINI_API_KEY`, else from `boltchat_secrets` encrypted with libsodium secretbox. The encryption key is derived (HKDF-SHA256) from `BOLTCHAT_ENCRYPTION_KEY` or `LOGGED_IN_KEY . LOGGED_IN_SALT`. If the salts change, the admin is asked to re-enter the key. The key is sent only in the `x-goog-api-key` header, never in URLs, REST responses, page HTML or logs (all log context goes through `Redactor`).
+* **Visitor sessions**: random 32-byte tokens in the `X-BoltChat-Session` header (no cookies); only an HMAC of the token is stored. Conversations use ULIDs and every read/write checks the owning session; foreign ids get the same 404 as missing ones.
+* **Admin routes**: `manage_boltchat` (settings, knowledge, deletes) and `view_boltchat_conversations` (read-only) capabilities, granted to administrators. REST nonces via `wp.apiFetch`.
+* **Fetching URLs**: `UrlPolicy` allows only the site's own host plus hosts the admin lists; others must resolve to public IPs (private, loopback, link-local, CGNAT, ULA and metadata ranges are blocked) and are pinned with `CURLOPT_RESOLVE`; redirects are followed manually (max 3) and re-checked; bodies capped at 2 MB; robots.txt respected.
+* **Uploads**: .txt and .pdf only, 10 MB max, MIME and magic-byte checks, stored under `uploads/boltchat-private/` with random names and deny rules (`.htaccess`, `web.config`, `index.php`). On Nginx add: `location ^~ /wp-content/uploads/boltchat-private/ { deny all; }`.
+* **Prompt injection**: knowledge is wrapped in `<knowledge>` blocks with tag-like text neutralised; fixed rules come first; a per-request canary detects prompt leaks and the answer is replaced with the fallback. Source ids returned by the model are validated against the supplied chunks.
+* **Output**: the widget renders Markdown through DOM APIs only (no `innerHTML`), with an allowlist of link schemes and hosts.
+* **Abuse**: per-session and global rate limits, a daily token budget, sessions per IP per hour, honeypot + timing checks, link-spam and repeated-character checks.

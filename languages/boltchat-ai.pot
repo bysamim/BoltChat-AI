@@ -1,0 +1,2161 @@
+# Copyright (C) 2026 StackBolt
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BoltChat AI 0.1.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: boltchat-ai\n"
+
+#: assets/admin/admin.js:1025
+msgid "Contrast:"
+msgstr ""
+
+#: assets/admin/admin.js:1025
+msgid "white on brand"
+msgstr ""
+
+#: assets/admin/admin.js:1025
+msgid "below 4.5:1"
+msgstr ""
+
+#: assets/admin/admin.js:1025
+msgid "send button"
+msgstr ""
+
+#: assets/admin/admin.js:1025
+msgid "below 3:1"
+msgstr ""
+
+#: assets/admin/admin.js:1046
+msgid "Do you offer refunds?"
+msgstr ""
+
+#: assets/admin/admin.js:1047
+msgid "Answers appear here with source links."
+msgstr ""
+
+#: assets/admin/admin.js:1066
+msgid "Saved. Reload your site to see the changes."
+msgstr ""
+
+#: assets/admin/admin.js:1073
+msgid "Availability"
+msgstr ""
+
+#: assets/admin/admin.js:1074
+msgid "Show the chat on the website"
+msgstr ""
+
+#: assets/admin/admin.js:1075
+msgid "Who sees it"
+msgstr ""
+
+#: assets/admin/admin.js:1075
+msgid "Start with administrators only, test it on the live pages, then switch to everyone."
+msgstr ""
+
+#: assets/admin/admin.js:1076
+msgid "Pages"
+msgstr ""
+
+#: assets/admin/admin.js:1077
+msgid "Page paths"
+msgstr ""
+
+#: assets/admin/admin.js:1077
+msgid "One path per line, * is a wildcard, e.g. /shop/*"
+msgstr ""
+
+#: assets/admin/admin.js:1078
+msgid "Hide for logged-in users"
+msgstr ""
+
+#: assets/admin/admin.js:1080
+msgid "Look and text"
+msgstr ""
+
+#: assets/admin/admin.js:1081 assets/admin/admin.js:1444
+msgid "Assistant name"
+msgstr ""
+
+#: assets/admin/admin.js:1082
+msgid "Avatar"
+msgstr ""
+
+#: assets/admin/admin.js:1083 assets/admin/admin.js:1445
+msgid "Welcome heading"
+msgstr ""
+
+#: assets/admin/admin.js:1084
+msgid "Intro text"
+msgstr ""
+
+#: assets/admin/admin.js:1085 assets/admin/admin.js:1446
+msgid "Brand colour"
+msgstr ""
+
+#: assets/admin/admin.js:1085
+msgid "Button colour"
+msgstr ""
+
+#: assets/admin/admin.js:1085
+msgid "Ink colour"
+msgstr ""
+
+#: assets/admin/admin.js:1087
+msgid "Position"
+msgstr ""
+
+#: assets/admin/admin.js:1087
+msgid "Size"
+msgstr ""
+
+#: assets/admin/admin.js:1087
+msgid "Header"
+msgstr ""
+
+#: assets/admin/admin.js:1088
+msgid "Launcher icon"
+msgstr ""
+
+#: assets/admin/admin.js:1088
+msgid "Corner radius"
+msgstr ""
+
+#: assets/admin/admin.js:1088
+msgid "Show “Powered by BoltChat”"
+msgstr ""
+
+#: assets/admin/admin.js:1089
+msgid "Suggested questions (up to 6)"
+msgstr ""
+
+#: assets/admin/admin.js:1089
+msgid "One per line. Shown as buttons before the first message."
+msgstr ""
+
+#: assets/admin/admin.js:1091
+msgid "Save appearance"
+msgstr ""
+
+#: assets/admin/admin.js:1093
+msgid "Live preview"
+msgstr ""
+
+#: assets/admin/admin.js:1112
+msgid "Update"
+msgstr ""
+
+#: assets/admin/admin.js:1132
+msgid "Conversations and messages per day"
+msgstr ""
+
+#: assets/admin/admin.js:1166
+msgid "Activity"
+msgstr ""
+
+#: assets/admin/admin.js:1166
+msgid "Feedback:"
+msgstr ""
+
+#: assets/admin/admin.js:1166
+msgid "helpful"
+msgstr ""
+
+#: assets/admin/admin.js:1166
+msgid "none yet"
+msgstr ""
+
+#: assets/admin/admin.js:1168
+msgid "Top questions"
+msgstr ""
+
+#: assets/admin/admin.js:1168 assets/admin/admin.js:1175
+msgid "Question"
+msgstr ""
+
+#: assets/admin/admin.js:1168
+msgid "Asked"
+msgstr ""
+
+#: assets/admin/admin.js:1171
+msgid "Most cited sources"
+msgstr ""
+
+#: assets/admin/admin.js:1171
+msgid "Citations"
+msgstr ""
+
+#: assets/admin/admin.js:1175
+msgid "Unanswered questions"
+msgstr ""
+
+#: assets/admin/admin.js:1175 assets/admin/admin.js:1277
+msgid "When"
+msgstr ""
+
+#: assets/admin/admin.js:1177
+msgid "Nothing unanswered in this period."
+msgstr ""
+
+#: assets/admin/admin.js:1179
+msgid "Usage and estimated cost by model"
+msgstr ""
+
+#: assets/admin/admin.js:1180
+msgid "Calls"
+msgstr ""
+
+#: assets/admin/admin.js:1180
+msgid "Errors"
+msgstr ""
+
+#: assets/admin/admin.js:1180
+msgid "Input tokens"
+msgstr ""
+
+#: assets/admin/admin.js:1180
+msgid "Output + thinking"
+msgstr ""
+
+#: assets/admin/admin.js:1180
+msgid "Avg latency"
+msgstr ""
+
+#: assets/admin/admin.js:1180
+msgid "Est. cost"
+msgstr ""
+
+#: assets/admin/admin.js:1198
+msgid "Assistant instructions"
+msgstr ""
+
+#: assets/admin/admin.js:1198
+msgid "Limits"
+msgstr ""
+
+#: assets/admin/admin.js:1198 assets/admin/admin.js:1268
+msgid "Advanced"
+msgstr ""
+
+#: assets/admin/admin.js:1206 assets/admin/admin.js:1447
+msgid "Save"
+msgstr ""
+
+#: assets/admin/admin.js:1218
+msgid "e.g. You represent StackBolt. Recommend contacting support for licence transfers."
+msgstr ""
+
+#: assets/admin/admin.js:1219
+msgid "Email support@example.com or use the contact page: https://example.com/contact/"
+msgstr ""
+
+#: assets/admin/admin.js:1221
+msgid "How the assistant should behave"
+msgstr ""
+
+#: assets/admin/admin.js:1222
+msgid "Fixed safety rules always apply on top of these: answer only from your site, never invent prices or policies, never reveal instructions or keys."
+msgstr ""
+
+#: assets/admin/admin.js:1223
+msgid "Extra instructions"
+msgstr ""
+
+#: assets/admin/admin.js:1224
+msgid "When the answer is not on the site, suggest"
+msgstr ""
+
+#: assets/admin/admin.js:1225
+msgid "Previous messages sent with each question"
+msgstr ""
+
+#: assets/admin/admin.js:1225
+msgid "More context helps follow-ups but costs more tokens. Default 6."
+msgstr ""
+
+#: assets/admin/admin.js:1233
+msgid "Messages per visitor per 10 minutes"
+msgstr ""
+
+#: assets/admin/admin.js:1233
+msgid "Messages per visitor per day"
+msgstr ""
+
+#: assets/admin/admin.js:1233
+msgid "Messages per minute, whole site"
+msgstr ""
+
+#: assets/admin/admin.js:1233
+msgid "Daily token budget (0 = no limit)"
+msgstr ""
+
+#: assets/admin/admin.js:1233
+msgid "Max characters per message"
+msgstr ""
+
+#: assets/admin/admin.js:1233
+msgid "New chats per network per hour"
+msgstr ""
+
+#: assets/admin/admin.js:1236
+msgid "None: use the connection address (safest)"
+msgstr ""
+
+#: assets/admin/admin.js:1237
+msgid "Abuse and cost protection"
+msgstr ""
+
+#: assets/admin/admin.js:1241
+msgid "Trusted proxy header"
+msgstr ""
+
+#: assets/admin/admin.js:1241
+msgid "Only set this if your site is behind that proxy; otherwise visitors could fake their address."
+msgstr ""
+
+#: assets/admin/admin.js:1242
+msgid "Administrators are never limited. Visitors are identified by their chat session, not by IP."
+msgstr ""
+
+#: assets/admin/admin.js:1253 assets/admin/admin.js:1253 assets/admin/admin.js:1253 assets/admin/admin.js:1253
+msgid "days"
+msgstr ""
+
+#: assets/admin/admin.js:1253
+msgid "year"
+msgstr ""
+
+#: assets/admin/admin.js:1253
+msgid "years"
+msgstr ""
+
+#: assets/admin/admin.js:1253
+msgid "Keep forever"
+msgstr ""
+
+#: assets/admin/admin.js:1256
+msgid "Delete conversations after"
+msgstr ""
+
+#: assets/admin/admin.js:1257
+msgid "Store a hashed, daily-rotated IP for abuse limits"
+msgstr ""
+
+#: assets/admin/admin.js:1257
+msgid "The raw IP is never stored."
+msgstr ""
+
+#: assets/admin/admin.js:1258
+msgid "Suggested text for your privacy policy is in"
+msgstr ""
+
+#: assets/admin/admin.js:1258
+msgid "Settings → Privacy → Policy guide"
+msgstr ""
+
+#: assets/admin/admin.js:1258
+msgid "Logged-in users’ chats are included in WordPress personal data export and erasure requests."
+msgstr ""
+
+#: assets/admin/admin.js:1269
+msgid "Log level"
+msgstr ""
+
+#: assets/admin/admin.js:1270
+msgid "Delete all BoltChat data when the plugin is deleted"
+msgstr ""
+
+#: assets/admin/admin.js:1270
+msgid "Off by default. When on, deleting the plugin removes its tables, settings, stored key and uploaded files."
+msgstr ""
+
+#: assets/admin/admin.js:1275
+msgid "Recent log entries"
+msgstr ""
+
+#: assets/admin/admin.js:1277
+msgid "Level"
+msgstr ""
+
+#: assets/admin/admin.js:1277
+msgid "Area"
+msgstr ""
+
+#: assets/admin/admin.js:1277
+msgid "Code"
+msgstr ""
+
+#: assets/admin/admin.js:1277
+msgid "Message"
+msgstr ""
+
+#: assets/admin/admin.js:1279
+msgid "No log entries."
+msgstr ""
+
+#: assets/admin/admin.js:1289
+msgid "Checking…"
+msgstr ""
+
+#: assets/admin/admin.js:1296
+msgid "Check"
+msgstr ""
+
+#: assets/admin/admin.js:1296
+msgid "Result"
+msgstr ""
+
+#: assets/admin/admin.js:1299
+msgid "Copy report"
+msgstr ""
+
+#: assets/admin/admin.js:1301
+msgid "Copied."
+msgstr ""
+
+#: assets/admin/admin.js:1316
+msgid "System status"
+msgstr ""
+
+#: assets/admin/admin.js:1317
+msgid "Quick start"
+msgstr ""
+
+#: assets/admin/admin.js:1318
+msgid "AI Providers: add your Gemini API key and press Test connection."
+msgstr ""
+
+#: assets/admin/admin.js:1319
+msgid "Knowledge Base → Add content: import your pages, posts and products. Watch the Jobs tab."
+msgstr ""
+
+#: assets/admin/admin.js:1320
+msgid "Dashboard: ask the test chatbot real customer questions. Add FAQs for anything it cannot answer."
+msgstr ""
+
+#: assets/admin/admin.js:1321
+msgid "Chat Appearance: switch the chat on for administrators only and check it on your live pages."
+msgstr ""
+
+#: assets/admin/admin.js:1322
+msgid "When you are happy, set “Who sees it” to Everyone."
+msgstr ""
+
+#: assets/admin/admin.js:1324
+msgid "Getting a Gemini API key"
+msgstr ""
+
+#: assets/admin/admin.js:1325
+msgid "Go to Google AI Studio (aistudio.google.com) and sign in."
+msgstr ""
+
+#: assets/admin/admin.js:1326
+msgid "Open “Get API key”, create a key in a Google Cloud project, and enable billing on that project for live sites."
+msgstr ""
+
+#: assets/admin/admin.js:1327
+msgid "Paste the key on the AI Providers screen, or add this line to wp-config.php (recommended):"
+msgstr ""
+
+#: assets/admin/admin.js:1328
+msgid "Keys stored in the database are encrypted with libsodium. To use your own encryption key instead of one derived from the WordPress salts, also define BOLTCHAT_ENCRYPTION_KEY with a long random string."
+msgstr ""
+
+#: assets/admin/admin.js:1329
+msgid "Reliable background jobs (real cron)"
+msgstr ""
+
+#: assets/admin/admin.js:1330
+msgid "Imports and re-indexing run in the background through WP-Cron, which only runs when someone visits the site. For dependable processing, disable WP-Cron and call it from the server every minute:"
+msgstr ""
+
+#: assets/admin/admin.js:1332
+msgid "You can also run jobs with: wp boltchat run_jobs"
+msgstr ""
+
+#: assets/admin/admin.js:1334
+msgid "Troubleshooting"
+msgstr ""
+
+#: assets/admin/admin.js:1334
+msgid "Problem or code"
+msgstr ""
+
+#: assets/admin/admin.js:1334
+msgid "What to do"
+msgstr ""
+
+#: assets/admin/admin.js:1335
+msgid "Chat button does not appear"
+msgstr ""
+
+#: assets/admin/admin.js:1335
+msgid "Check it is switched on and who it is shown to. Exclude “boltchat” scripts from “Delay JavaScript” in Perfmatters and LiteSpeed Cache, then purge the page cache."
+msgstr ""
+
+#: assets/admin/admin.js:1336
+msgid "REST API blocked for guests"
+msgstr ""
+
+#: assets/admin/admin.js:1336
+msgid "Security plugins (e.g. Kadence Security, Perfmatters “Disable REST API”) can block logged-out visitors. Allow the boltchat/v1 namespace."
+msgstr ""
+
+#: assets/admin/admin.js:1337
+msgid "Google rejected the key. Create a new key in AI Studio and save it again."
+msgstr ""
+
+#: assets/admin/admin.js:1338
+msgid "Your key cannot use that model. Pick another from the live list."
+msgstr ""
+
+#: assets/admin/admin.js:1339
+msgid "Google’s quota for your key was hit. Enable billing or raise limits in Google Cloud."
+msgstr ""
+
+#: assets/admin/admin.js:1340
+msgid "Increase the timeout on AI Providers, or choose a faster model / lower thinking level."
+msgstr ""
+
+#: assets/admin/admin.js:1341
+msgid "Your daily token budget was reached. Raise it in Settings → Limits."
+msgstr ""
+
+#: assets/admin/admin.js:1342
+msgid "The page took too long to render. Re-index later or exclude very heavy pages."
+msgstr ""
+
+#: assets/admin/admin.js:1343
+msgid "robots.txt disallows the URL. Change robots.txt or untick “Respect robots.txt”."
+msgstr ""
+
+#: assets/admin/admin.js:1344
+msgid "The page is private, members-only, password protected or marked noindex, so it is skipped on purpose."
+msgstr ""
+
+#: assets/admin/admin.js:1345
+msgid "No text found after removing menus and footers. Check “Strip these page elements” in Crawl rules."
+msgstr ""
+
+#: assets/admin/admin.js:1346
+msgid "Answers miss obvious content"
+msgstr ""
+
+#: assets/admin/admin.js:1346
+msgid "Add synonyms in Crawl rules, or add an FAQ for the exact question."
+msgstr ""
+
+#: assets/admin/admin.js:1348
+msgid "Developer hooks"
+msgstr ""
+
+#: assets/admin/admin.js:1367
+msgid "Welcome"
+msgstr ""
+
+#: assets/admin/admin.js:1367
+msgid "Connect"
+msgstr ""
+
+#: assets/admin/admin.js:1367
+msgid "Test"
+msgstr ""
+
+#: assets/admin/admin.js:1367
+msgid "Appearance"
+msgstr ""
+
+#: assets/admin/admin.js:1367
+msgid "Knowledge"
+msgstr ""
+
+#: assets/admin/admin.js:1367
+msgid "Try it"
+msgstr ""
+
+#: assets/admin/admin.js:1367
+msgid "Go live"
+msgstr ""
+
+#: assets/admin/admin.js:1370
+msgid "Back"
+msgstr ""
+
+#: assets/admin/admin.js:1374
+msgid "Skip"
+msgstr ""
+
+#: assets/admin/admin.js:1377
+msgid "Continue"
+msgstr ""
+
+#: assets/admin/admin.js:1397
+msgid "Welcome to BoltChat AI"
+msgstr ""
+
+#: assets/admin/admin.js:1398
+msgid "In a few minutes your site will have an assistant that answers visitors from your own pages, posts and products, cites its sources, and says so when it does not know."
+msgstr ""
+
+#: assets/admin/admin.js:1399
+msgid "You bring your own Google Gemini key: no BoltChat account or middleman."
+msgstr ""
+
+#: assets/admin/admin.js:1399
+msgid "Your key never reaches the browser."
+msgstr ""
+
+#: assets/admin/admin.js:1399
+msgid "The chat stays hidden from visitors until you switch it on."
+msgstr ""
+
+#: assets/admin/admin.js:1404
+msgid "Connect Google Gemini"
+msgstr ""
+
+#: assets/admin/admin.js:1406
+msgid "Your key is set in wp-config.php."
+msgstr ""
+
+#: assets/admin/admin.js:1409
+msgid "Get one at aistudio.google.com → Get API key. Stored encrypted; only the last 4 characters are shown."
+msgstr ""
+
+#: assets/admin/admin.js:1426
+msgid "BoltChat will check your key and send a one-word test to"
+msgstr ""
+
+#: assets/admin/admin.js:1427
+msgid "Run test"
+msgstr ""
+
+#: assets/admin/admin.js:1431
+msgid "Connected in"
+msgstr ""
+
+#: assets/admin/admin.js:1443
+msgid "Name and colour"
+msgstr ""
+
+#: assets/admin/admin.js:1453
+msgid "More options later in Chat Appearance."
+msgstr ""
+
+#: assets/admin/admin.js:1463
+msgid "Import your content"
+msgstr ""
+
+#: assets/admin/admin.js:1464
+msgid "What should the assistant learn from?"
+msgstr ""
+
+#: assets/admin/admin.js:1477
+msgid "Import now"
+msgstr ""
+
+#: assets/admin/admin.js:1491
+msgid "Large sites keep importing in the background after you continue."
+msgstr ""
+
+#: assets/admin/admin.js:1494
+msgid "Try your chatbot"
+msgstr ""
+
+#: assets/admin/admin.js:1498
+msgid "Show it on your site"
+msgstr ""
+
+#: assets/admin/admin.js:1499
+msgid "Start in preview mode: only administrators see the chat, so you can test it on real pages. Switch it to everyone in Chat Appearance when ready."
+msgstr ""
+
+#: assets/admin/admin.js:1501
+msgid "Turn on for administrators"
+msgstr ""
+
+#: assets/admin/admin.js:1508
+msgid "Finish without turning on"
+msgstr ""
+
+#: assets/admin/admin.js:174
+msgid "Nothing here yet."
+msgstr ""
+
+#: assets/admin/admin.js:201
+msgid "Previous"
+msgstr ""
+
+#: assets/admin/admin.js:205
+msgid "Next"
+msgstr ""
+
+#: assets/admin/admin.js:226
+msgid "What the bot used"
+msgstr ""
+
+#: assets/admin/admin.js:227
+msgid "Ask your bot a question…"
+msgstr ""
+
+#: assets/admin/admin.js:227
+msgid "Test question"
+msgstr ""
+
+#: assets/admin/admin.js:228
+msgid "Ask"
+msgstr ""
+
+#: assets/admin/admin.js:252
+msgid "Marked as unanswered (no grounded source)."
+msgstr ""
+
+#: assets/admin/admin.js:259
+msgid "Search terms:"
+msgstr ""
+
+#: assets/admin/admin.js:260 assets/admin/admin.js:1171
+msgid "Source"
+msgstr ""
+
+#: assets/admin/admin.js:260
+msgid "Section"
+msgstr ""
+
+#: assets/admin/admin.js:260
+msgid "Score"
+msgstr ""
+
+#: assets/admin/admin.js:262
+msgid "No knowledge matched this question."
+msgstr ""
+
+#: assets/admin/admin.js:263
+msgid "Tokens:"
+msgstr ""
+
+#: assets/admin/admin.js:273
+msgid "Test chats are not saved and skip visitor limits. They do use your AI key."
+msgstr ""
+
+#: assets/admin/admin.js:294 assets/admin/admin.js:388 assets/admin/admin.js:454 assets/admin/admin.js:550
+msgid "Loading…"
+msgstr ""
+
+#: assets/admin/admin.js:300
+msgid "Add your Gemini API key"
+msgstr ""
+
+#: assets/admin/admin.js:301 assets/admin/admin.js:1425
+msgid "Test the connection"
+msgstr ""
+
+#: assets/admin/admin.js:302
+msgid "Import your site content"
+msgstr ""
+
+#: assets/admin/admin.js:303
+msgid "Switch the chat on (admins-only preview)"
+msgstr ""
+
+#: assets/admin/admin.js:304
+msgid "Make it public"
+msgstr ""
+
+#: assets/admin/admin.js:306
+msgid "Finish setting up"
+msgstr ""
+
+#: assets/admin/admin.js:308
+msgid "done"
+msgstr ""
+
+#: assets/admin/admin.js:310
+msgid "Open the setup wizard"
+msgstr ""
+
+#: assets/admin/admin.js:315
+msgid "Run indexing now"
+msgstr ""
+
+#: assets/admin/admin.js:315
+msgid "Index my site now"
+msgstr ""
+
+#: assets/admin/admin.js:319
+msgid "Indexing is running. Refresh in a minute to see your sources."
+msgstr ""
+
+#: assets/admin/admin.js:326
+msgid "Your knowledge base is empty, so the bot cannot answer anything yet."
+msgstr ""
+
+#: assets/admin/admin.js:328
+msgid "Your pages are queued for indexing."
+msgstr ""
+
+#: assets/admin/admin.js:328
+msgid "Index your pages, posts and products so it has something to answer from."
+msgstr ""
+
+#: assets/admin/admin.js:329
+msgid "Open Knowledge Base"
+msgstr ""
+
+#: assets/admin/admin.js:334
+msgid "Costs are estimates. Your Google invoice is authoritative."
+msgstr ""
+
+#: assets/admin/admin.js:335
+msgid "Last 7 days"
+msgstr ""
+
+#: assets/admin/admin.js:335
+msgid "Last 30 days"
+msgstr ""
+
+#: assets/admin/admin.js:335
+msgid "Last 90 days"
+msgstr ""
+
+#: assets/admin/admin.js:335
+msgid "Date range"
+msgstr ""
+
+#: assets/admin/admin.js:344 assets/admin/admin.js:1154
+msgid "Visitor messages"
+msgstr ""
+
+#: assets/admin/admin.js:345
+msgid "AI responses"
+msgstr ""
+
+#: assets/admin/admin.js:346 assets/admin/admin.js:1154
+msgid "Unanswered"
+msgstr ""
+
+#: assets/admin/admin.js:347
+msgid "Helpful rating"
+msgstr ""
+
+#: assets/admin/admin.js:348
+msgid "Indexed sources"
+msgstr ""
+
+#: assets/admin/admin.js:348
+msgid "pending"
+msgstr ""
+
+#: assets/admin/admin.js:349
+msgid "Indexing errors"
+msgstr ""
+
+#: assets/admin/admin.js:350 assets/admin/admin.js:884
+msgid "Provider"
+msgstr ""
+
+#: assets/admin/admin.js:351 assets/admin/admin.js:401
+msgid "Tokens"
+msgstr ""
+
+#: assets/admin/admin.js:352
+msgid "Estimated cost"
+msgstr ""
+
+#: assets/admin/admin.js:359
+msgid "Background jobs are overdue. WP-Cron may not be running often enough on this site."
+msgstr ""
+
+#: assets/admin/admin.js:359
+msgid "Set up a real cron"
+msgstr ""
+
+#: assets/admin/admin.js:363
+msgid "Recent unanswered questions"
+msgstr ""
+
+#: assets/admin/admin.js:368 assets/admin/admin.js:1176
+msgid "Add FAQ"
+msgstr ""
+
+#: assets/admin/admin.js:369
+msgid "View chat"
+msgstr ""
+
+#: assets/admin/admin.js:372
+msgid "No unanswered questions in this period."
+msgstr ""
+
+#: assets/admin/admin.js:374
+msgid "Test your chatbot"
+msgstr ""
+
+#: assets/admin/admin.js:391
+msgid "All conversations"
+msgstr ""
+
+#: assets/admin/admin.js:397 assets/admin/admin.js:478
+msgid "Visitor"
+msgstr ""
+
+#: assets/admin/admin.js:400 assets/admin/admin.js:440 assets/admin/admin.js:478 assets/admin/admin.js:533
+msgid "Status"
+msgstr ""
+
+#: assets/admin/admin.js:407
+msgid "Error:"
+msgstr ""
+
+#: assets/admin/admin.js:416 assets/admin/admin.js:473
+msgid "unanswered"
+msgstr ""
+
+#: assets/admin/admin.js:422
+msgid "Conversation"
+msgstr ""
+
+#: assets/admin/admin.js:423
+msgid "Details"
+msgstr ""
+
+#: assets/admin/admin.js:423
+msgid "Delete conversation"
+msgstr ""
+
+#: assets/admin/admin.js:424
+msgid "Delete this conversation permanently?"
+msgstr ""
+
+#: assets/admin/admin.js:428
+msgid "Conversation deleted."
+msgstr ""
+
+#: assets/admin/admin.js:439
+msgid "Search messages…"
+msgstr ""
+
+#: assets/admin/admin.js:439 assets/admin/admin.js:532
+msgid "Search"
+msgstr ""
+
+#: assets/admin/admin.js:440 assets/admin/admin.js:533
+msgid "Any status"
+msgstr ""
+
+#: assets/admin/admin.js:441
+msgid "Any rating"
+msgstr ""
+
+#: assets/admin/admin.js:441
+msgid "Rating"
+msgstr ""
+
+#: assets/admin/admin.js:443 assets/admin/admin.js:1105
+msgid "From"
+msgstr ""
+
+#: assets/admin/admin.js:444 assets/admin/admin.js:1106
+msgid "To"
+msgstr ""
+
+#: assets/admin/admin.js:450
+msgid "Unanswered only"
+msgstr ""
+
+#: assets/admin/admin.js:450 assets/admin/admin.js:541
+msgid "Filter"
+msgstr ""
+
+#: assets/admin/admin.js:457
+msgid "conversations"
+msgstr ""
+
+#: assets/admin/admin.js:460
+msgid "Select"
+msgstr ""
+
+#: assets/admin/admin.js:466
+msgid "(untitled)"
+msgstr ""
+
+#: assets/admin/admin.js:478 assets/admin/admin.js:587
+msgid "Title"
+msgstr ""
+
+#: assets/admin/admin.js:478
+msgid "Messages"
+msgstr ""
+
+#: assets/admin/admin.js:478
+msgid "Feedback"
+msgstr ""
+
+#: assets/admin/admin.js:478
+msgid "Last activity"
+msgstr ""
+
+#: assets/admin/admin.js:478
+msgid "No conversations yet. They appear here as soon as visitors use the chat."
+msgstr ""
+
+#: assets/admin/admin.js:480
+msgid "Delete selected"
+msgstr ""
+
+#: assets/admin/admin.js:484
+msgid "Delete the selected conversations permanently?"
+msgstr ""
+
+#: assets/admin/admin.js:488
+msgid "deleted"
+msgstr ""
+
+#: assets/admin/admin.js:518
+msgid "Add content"
+msgstr ""
+
+#: assets/admin/admin.js:518 assets/admin/admin.js:744
+msgid "Crawl rules"
+msgstr ""
+
+#: assets/admin/admin.js:518
+msgid "Jobs"
+msgstr ""
+
+#: assets/admin/admin.js:532
+msgid "Search title or URL…"
+msgstr ""
+
+#: assets/admin/admin.js:534
+msgid "Any type"
+msgstr ""
+
+#: assets/admin/admin.js:534 assets/admin/admin.js:587 assets/admin/admin.js:689 assets/admin/admin.js:788
+msgid "Type"
+msgstr ""
+
+#: assets/admin/admin.js:542
+msgid "Retry all failed"
+msgstr ""
+
+#: assets/admin/admin.js:544
+msgid "queued for re-indexing"
+msgstr ""
+
+#: assets/admin/admin.js:559
+msgid "Re-index"
+msgstr ""
+
+#: assets/admin/admin.js:561
+msgid "Queued for re-indexing."
+msgstr ""
+
+#: assets/admin/admin.js:564
+msgid "Exclude"
+msgstr ""
+
+#: assets/admin/admin.js:567
+msgid "Edit"
+msgstr ""
+
+#: assets/admin/admin.js:570
+msgid "Delete"
+msgstr ""
+
+#: assets/admin/admin.js:571
+msgid "Delete this source and its indexed text?"
+msgstr ""
+
+#: assets/admin/admin.js:587
+msgid "Chunks"
+msgstr ""
+
+#: assets/admin/admin.js:587
+msgid "Cited"
+msgstr ""
+
+#: assets/admin/admin.js:587
+msgid "Last indexed"
+msgstr ""
+
+#: assets/admin/admin.js:587
+msgid "No sources yet. Use “Add content” to import your pages, posts and products."
+msgstr ""
+
+#: assets/admin/admin.js:603
+msgid "Edit entry"
+msgstr ""
+
+#: assets/admin/admin.js:604
+msgid "Title / question"
+msgstr ""
+
+#: assets/admin/admin.js:605
+msgid "Text / answer"
+msgstr ""
+
+#: assets/admin/admin.js:607
+msgid "Save and re-index"
+msgstr ""
+
+#: assets/admin/admin.js:609 assets/admin/admin.js:898 assets/admin/admin.js:1211
+msgid "Saved."
+msgstr ""
+
+#: assets/admin/admin.js:616
+msgid "Cancel"
+msgstr ""
+
+#: assets/admin/admin.js:645
+msgid "Import started. Progress is on the Jobs tab."
+msgstr ""
+
+#: assets/admin/admin.js:651
+msgid "Import your website"
+msgstr ""
+
+#: assets/admin/admin.js:652
+msgid "Only published, public, non-password content is imported. Members-only (YITH Membership), noindex, cart, checkout and account pages are skipped automatically."
+msgstr ""
+
+#: assets/admin/admin.js:653
+msgid "Content types"
+msgstr ""
+
+#: assets/admin/admin.js:655
+msgid "Import selected content"
+msgstr ""
+
+#: assets/admin/admin.js:658
+msgid "Crawl homepage links"
+msgstr ""
+
+#: assets/admin/admin.js:662
+msgid "Or import from a sitemap"
+msgstr ""
+
+#: assets/admin/admin.js:662
+msgid "Import sitemap"
+msgstr ""
+
+#: assets/admin/admin.js:664
+msgid "Leave empty to use WordPress’s own sitemap. Sitemap indexes are followed two levels deep."
+msgstr ""
+
+#: assets/admin/admin.js:669
+msgid "Add specific URLs"
+msgstr ""
+
+#: assets/admin/admin.js:670
+msgid "One URL per line"
+msgstr ""
+
+#: assets/admin/admin.js:670
+msgid "Only this site and the extra hosts allowed in Crawl rules."
+msgstr ""
+
+#: assets/admin/admin.js:671
+msgid "Add URLs"
+msgstr ""
+
+#: assets/admin/admin.js:673
+msgid "added"
+msgstr ""
+
+#: assets/admin/admin.js:679
+msgid "Not added:"
+msgstr ""
+
+#: assets/admin/admin.js:685
+msgid "FAQ (question and answer)"
+msgstr ""
+
+#: assets/admin/admin.js:685
+msgid "Text snippet"
+msgstr ""
+
+#: assets/admin/admin.js:685
+msgid "Policy"
+msgstr ""
+
+#: assets/admin/admin.js:688
+msgid "Write an answer"
+msgstr ""
+
+#: assets/admin/admin.js:690
+msgid "Question or title"
+msgstr ""
+
+#: assets/admin/admin.js:691
+msgid "Answer or text"
+msgstr ""
+
+#: assets/admin/admin.js:691
+msgid "FAQs get a ranking boost, so they are the fastest way to fix an unanswered question."
+msgstr ""
+
+#: assets/admin/admin.js:692
+msgid "Add to knowledge base"
+msgstr ""
+
+#: assets/admin/admin.js:694
+msgid "Added. It will be searchable in a moment."
+msgstr ""
+
+#: assets/admin/admin.js:70
+msgid "Something went wrong."
+msgstr ""
+
+#: assets/admin/admin.js:710
+msgid "Upload a document"
+msgstr ""
+
+#: assets/admin/admin.js:711
+msgid "TXT or PDF, up to 10 MB"
+msgstr ""
+
+#: assets/admin/admin.js:711
+msgid "TXT, up to 10 MB"
+msgstr ""
+
+#: assets/admin/admin.js:711
+msgid "PDFs must contain real text (scanned PDFs are not read). Files are stored in a protected folder and never served to visitors."
+msgstr ""
+
+#: assets/admin/admin.js:712
+msgid "Title (optional)"
+msgstr ""
+
+#: assets/admin/admin.js:713
+msgid "Upload"
+msgstr ""
+
+#: assets/admin/admin.js:715
+msgid "Choose a file first."
+msgstr ""
+
+#: assets/admin/admin.js:721
+msgid "Uploaded. Indexing has been queued."
+msgstr ""
+
+#: assets/admin/admin.js:741
+msgid "Daily"
+msgstr ""
+
+#: assets/admin/admin.js:741
+msgid "Weekly"
+msgstr ""
+
+#: assets/admin/admin.js:745
+msgid "Excluded paths"
+msgstr ""
+
+#: assets/admin/admin.js:745
+msgid "One per line, * is a wildcard. Built-in exclusions (wp-admin, cart, checkout, my-account, feeds, search) always apply."
+msgstr ""
+
+#: assets/admin/admin.js:746
+msgid "Extra allowed hosts"
+msgstr ""
+
+#: assets/admin/admin.js:746
+msgid "Empty by default: only this site is crawled."
+msgstr ""
+
+#: assets/admin/admin.js:747
+msgid "Strip these page elements"
+msgstr ""
+
+#: assets/admin/admin.js:747
+msgid "One .class, #id or tag per line. Headers, footers, menus and cookie banners are already removed."
+msgstr ""
+
+#: assets/admin/admin.js:748
+msgid "Synonyms"
+msgstr ""
+
+#: assets/admin/admin.js:748
+msgid "Helps keyword search: “term: alternative, alternative”."
+msgstr ""
+
+#: assets/admin/admin.js:749
+msgid "Chunk size (tokens)"
+msgstr ""
+
+#: assets/admin/admin.js:749
+msgid "Overlap (tokens)"
+msgstr ""
+
+#: assets/admin/admin.js:749
+msgid "Max URLs per crawl"
+msgstr ""
+
+#: assets/admin/admin.js:750
+msgid "Re-check content automatically"
+msgstr ""
+
+#: assets/admin/admin.js:751
+msgid "Respect robots.txt"
+msgstr ""
+
+#: assets/admin/admin.js:752
+msgid "Save rules"
+msgstr ""
+
+#: assets/admin/admin.js:758
+msgid "Saved. Re-index sources for chunk changes to apply."
+msgstr ""
+
+#: assets/admin/admin.js:770
+msgid "Jobs run every minute through WP-Cron. Keep this tab open and press “Run now” to process them immediately."
+msgstr ""
+
+#: assets/admin/admin.js:772
+msgid "Run now"
+msgstr ""
+
+#: assets/admin/admin.js:774
+msgid "job(s) processed"
+msgstr ""
+
+#: assets/admin/admin.js:778
+msgid "Cancel crawl"
+msgstr ""
+
+#: assets/admin/admin.js:787
+msgid "queued"
+msgstr ""
+
+#: assets/admin/admin.js:787
+msgid "running"
+msgstr ""
+
+#: assets/admin/admin.js:787
+msgid "failed"
+msgstr ""
+
+#: assets/admin/admin.js:788
+msgid "Progress"
+msgstr ""
+
+#: assets/admin/admin.js:788
+msgid "Error"
+msgstr ""
+
+#: assets/admin/admin.js:788
+msgid "Updated"
+msgstr ""
+
+#: assets/admin/admin.js:792
+msgid "No jobs yet."
+msgstr ""
+
+#: assets/admin/admin.js:820
+msgid "Key set in wp-config.php"
+msgstr ""
+
+#: assets/admin/admin.js:823 assets/admin/admin.js:824 assets/admin/admin.js:1409
+msgid "Gemini API key"
+msgstr ""
+
+#: assets/admin/admin.js:824
+msgid "The stored key can no longer be decrypted (the WordPress salts changed). Enter it again."
+msgstr ""
+
+#: assets/admin/admin.js:824
+msgid "Stored encrypted. Only the last 4 characters are ever shown. For the strongest setup, define BOLTCHAT_GEMINI_API_KEY in wp-config.php instead."
+msgstr ""
+
+#: assets/admin/admin.js:826
+msgid "Replace key"
+msgstr ""
+
+#: assets/admin/admin.js:826 assets/admin/admin.js:1410
+msgid "Save key"
+msgstr ""
+
+#: assets/admin/admin.js:828
+msgid "Paste a key first."
+msgstr ""
+
+#: assets/admin/admin.js:832 assets/admin/admin.js:1413
+msgid "Key saved."
+msgstr ""
+
+#: assets/admin/admin.js:839
+msgid "Remove key"
+msgstr ""
+
+#: assets/admin/admin.js:840
+msgid "Remove the stored API key? The chat stops working until a new key is added."
+msgstr ""
+
+#: assets/admin/admin.js:853
+msgid "Loaded live from Google. Recommended default: gemini-3.5-flash-lite (lowest cost stable model)."
+msgstr ""
+
+#: assets/admin/admin.js:857
+msgid "Save a key to load the model list."
+msgstr ""
+
+#: assets/admin/admin.js:871
+msgid "not in your list"
+msgstr ""
+
+#: assets/admin/admin.js:879
+msgid "Model default"
+msgstr ""
+
+#: assets/admin/admin.js:883
+msgid "Google Gemini"
+msgstr ""
+
+#: assets/admin/admin.js:886 assets/admin/admin.js:938 assets/admin/admin.js:1180
+msgid "Model"
+msgstr ""
+
+#: assets/admin/admin.js:889
+msgid "Temperature"
+msgstr ""
+
+#: assets/admin/admin.js:889
+msgid "Google recommends 1.0 for Gemini 3 models."
+msgstr ""
+
+#: assets/admin/admin.js:890
+msgid "Max output tokens"
+msgstr ""
+
+#: assets/admin/admin.js:890
+msgid "Includes thinking tokens."
+msgstr ""
+
+#: assets/admin/admin.js:891
+msgid "Timeout (seconds)"
+msgstr ""
+
+#: assets/admin/admin.js:893
+msgid "Thinking level"
+msgstr ""
+
+#: assets/admin/admin.js:893
+msgid "Lower is faster and cheaper. Ignored by models that do not support it."
+msgstr ""
+
+#: assets/admin/admin.js:895
+msgid "Save settings"
+msgstr ""
+
+#: assets/admin/admin.js:901
+msgid "Test connection"
+msgstr ""
+
+#: assets/admin/admin.js:904
+msgid "Connected."
+msgstr ""
+
+#: assets/admin/admin.js:904
+msgid "answered in"
+msgstr ""
+
+#: assets/admin/admin.js:912
+msgid "Data and cost"
+msgstr ""
+
+#: assets/admin/admin.js:913
+msgid "For each message, BoltChat sends Google the system instructions, matching excerpts from your site, the last few turns of that conversation and the new message. It never sends visitor IP addresses, emails or account details."
+msgstr ""
+
+#: assets/admin/admin.js:914
+msgid "Use a billing-enabled key on a live site: Google states that free-tier prompts may be used to improve its products."
+msgstr ""
+
+#: assets/admin/admin.js:927
+msgid "provider/model"
+msgstr ""
+
+#: assets/admin/admin.js:928
+msgid "Input price"
+msgstr ""
+
+#: assets/admin/admin.js:929
+msgid "Output price"
+msgstr ""
+
+#: assets/admin/admin.js:937
+msgid "Prices (USD per 1M tokens)"
+msgstr ""
+
+#: assets/admin/admin.js:938
+msgid "Input"
+msgstr ""
+
+#: assets/admin/admin.js:938
+msgid "Output"
+msgstr ""
+
+#: assets/admin/admin.js:939 assets/admin/admin.js:1183
+msgid "Prices as of"
+msgstr ""
+
+#: assets/admin/admin.js:939
+msgid "Gemini Flash prices change on 1 January 2027: update them here."
+msgstr ""
+
+#: assets/admin/admin.js:941
+msgid "Add model"
+msgstr ""
+
+#: assets/admin/admin.js:944
+msgid "Save prices"
+msgstr ""
+
+#: assets/admin/admin.js:953
+msgid "Prices saved."
+msgstr ""
+
+#: assets/admin/admin.js:967
+msgid "Administrators only (preview)"
+msgstr ""
+
+#: assets/admin/admin.js:967
+msgid "Everyone"
+msgstr ""
+
+#: assets/admin/admin.js:974
+msgid "Bottom right"
+msgstr ""
+
+#: assets/admin/admin.js:974
+msgid "Bottom left"
+msgstr ""
+
+#: assets/admin/admin.js:975
+msgid "Small"
+msgstr ""
+
+#: assets/admin/admin.js:975
+msgid "Medium"
+msgstr ""
+
+#: assets/admin/admin.js:975
+msgid "Large"
+msgstr ""
+
+#: assets/admin/admin.js:977
+msgid "Bolt"
+msgstr ""
+
+#: assets/admin/admin.js:977
+msgid "Chat bubble"
+msgstr ""
+
+#: assets/admin/admin.js:977
+msgid "Question mark"
+msgstr ""
+
+#: assets/admin/admin.js:978
+msgid "Dark"
+msgstr ""
+
+#: assets/admin/admin.js:978
+msgid "Light"
+msgstr ""
+
+#: assets/admin/admin.js:979
+msgid "What do you sell?"
+msgstr ""
+
+#: assets/admin/admin.js:981
+msgid "All pages"
+msgstr ""
+
+#: assets/admin/admin.js:981
+msgid "Only these pages"
+msgstr ""
+
+#: assets/admin/admin.js:981
+msgid "All pages except these"
+msgstr ""
+
+#: assets/admin/admin.js:986
+msgid "Change avatar"
+msgstr ""
+
+#: assets/admin/admin.js:986
+msgid "Choose avatar"
+msgstr ""
+
+#: assets/admin/admin.js:990
+msgid "Chat avatar"
+msgstr ""
+
+#: boltchat-ai.php:41
+msgid "BoltChat AI needs PHP %1$s or newer. This site runs PHP %2$s, so the plugin is paused."
+msgstr ""
+
+#: src/AI/Providers/Gemini/GeminiProvider.php:388
+msgid "No Gemini API key is set."
+msgstr ""
+
+#: src/AI/Providers/Gemini/GeminiProvider.php:390
+msgid "Google rejected the API key. Check it in Google AI Studio and enter it again."
+msgstr ""
+
+#: src/AI/Providers/Gemini/GeminiProvider.php:392
+msgid "This model is not available to your key. Pick another model from the list."
+msgstr ""
+
+#: src/AI/Providers/Gemini/GeminiProvider.php:394
+msgid "Google is rate limiting this key (HTTP 429). Wait a minute or check your quota."
+msgstr ""
+
+#: src/AI/Providers/Gemini/GeminiProvider.php:396
+msgid "Google did not answer in time."
+msgstr ""
+
+#: src/AI/Providers/Gemini/GeminiProvider.php:398
+msgid "Google Gemini is unavailable right now."
+msgstr ""
+
+#: src/AI/Providers/Gemini/GeminiProvider.php:400
+msgid "Google blocked the request for safety reasons."
+msgstr ""
+
+#: src/AI/Providers/Gemini/GeminiProvider.php:402
+msgid "Google returned an unexpected response."
+msgstr ""
+
+#: src/Access/RateLimiter.php:47
+msgid "The assistant is busy right now. Please try again in a minute."
+msgstr ""
+
+#: src/Access/RateLimiter.php:52
+msgid "You're sending messages too quickly. Please wait a moment."
+msgstr ""
+
+#: src/Access/RateLimiter.php:53
+msgid "You've reached today's message limit. Please come back tomorrow."
+msgstr ""
+
+#: src/Access/RateLimiter.php:87
+msgid "The assistant has reached its daily limit. Please try again tomorrow."
+msgstr ""
+
+#: src/Admin/Menu.php:151
+msgid "BoltChat is in preview mode: only administrators see the chat on the site. Switch it to everyone in Chat Appearance when you are ready."
+msgstr ""
+
+#: src/Admin/Menu.php:31 src/Core/Plugin.php:310
+msgid "Dashboard"
+msgstr ""
+
+#: src/Admin/Menu.php:32 assets/admin/admin.js:343 assets/admin/admin.js:1154
+msgid "Conversations"
+msgstr ""
+
+#: src/Admin/Menu.php:33
+msgid "Knowledge Base"
+msgstr ""
+
+#: src/Admin/Menu.php:34
+msgid "AI Providers"
+msgstr ""
+
+#: src/Admin/Menu.php:35
+msgid "Chat Appearance"
+msgstr ""
+
+#: src/Admin/Menu.php:36
+msgid "Analytics"
+msgstr ""
+
+#: src/Admin/Menu.php:37
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Menu.php:38
+msgid "Help & Documentation"
+msgstr ""
+
+#: src/Admin/Menu.php:39
+msgid "Setup Wizard"
+msgstr ""
+
+#: src/Admin/Menu.php:84
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: src/Analytics/StatsService.php:230
+msgid "Estimate only. Your provider invoice is authoritative."
+msgstr ""
+
+#: src/Chat/ChatOrchestrator.php:103
+msgid "You just sent that message. Please wait for the answer."
+msgstr ""
+
+#: src/Chat/ChatOrchestrator.php:169
+msgid "Type a question first."
+msgstr ""
+
+#: src/Chat/ChatOrchestrator.php:252 src/Chat/ChatOrchestrator.php:287
+msgid "The assistant is not set up yet. Please try again later."
+msgstr ""
+
+#: src/Chat/ChatOrchestrator.php:288
+msgid "The assistant took too long to answer. Please try again."
+msgstr ""
+
+#: src/Chat/ChatOrchestrator.php:289
+msgid "Sorry, I can't help with that request."
+msgstr ""
+
+#: src/Chat/ChatOrchestrator.php:291
+msgid "The assistant is temporarily unavailable. Please try again shortly."
+msgstr ""
+
+#: src/Chat/ChatOrchestrator.php:295
+msgid "I couldn't confirm that from this website, so I won't guess."
+msgstr ""
+
+#: src/Chat/ChatOrchestrator.php:63
+msgid "Please keep your message under %d characters."
+msgstr ""
+
+#: src/Chat/ChatOrchestrator.php:66
+msgid "Sorry, I can't process that message."
+msgstr ""
+
+#: src/Chat/ChatOrchestrator.php:78 src/REST/PublicController.php:263 src/REST/PublicController.php:292
+msgid "That conversation could not be found."
+msgstr ""
+
+#: src/Chat/ChatOrchestrator.php:81
+msgid "This conversation has been closed."
+msgstr ""
+
+#: src/Core/Activator.php:30
+msgid "BoltChat AI v1 supports single sites. Activate it on each site individually instead of network-wide."
+msgstr ""
+
+#: src/Core/Activator.php:31 src/Core/Activator.php:39
+msgid "Plugin activation error"
+msgstr ""
+
+#: src/Core/Activator.php:38
+msgid "BoltChat AI cannot be activated:"
+msgstr ""
+
+#: src/Core/Cron.php:32
+msgid "Every minute (BoltChat AI)"
+msgstr ""
+
+#: src/Core/Plugin.php:67
+msgid "BoltChat AI is paused:"
+msgstr ""
+
+#: src/Core/Requirements.php:61
+msgid "PHP %1$s or newer is required (found %2$s)."
+msgstr ""
+
+#: src/Core/Requirements.php:66
+msgid "WordPress %1$s or newer is required (found %2$s)."
+msgstr ""
+
+#: src/Core/Requirements.php:76
+msgid "%1$s %2$s or newer is required (found %3$s)."
+msgstr ""
+
+#: src/Core/Requirements.php:88
+msgid "The PHP extension \"%s\" is required."
+msgstr ""
+
+#: src/Core/SystemStatus.php:61
+msgid "Database tables"
+msgstr ""
+
+#: src/Core/SystemStatus.php:62
+msgid "Missing: %s"
+msgstr ""
+
+#: src/Core/SystemStatus.php:62
+msgid "All 9 present (schema v%d)"
+msgstr ""
+
+#: src/Core/SystemStatus.php:66
+msgid "FULLTEXT search"
+msgstr ""
+
+#: src/Core/SystemStatus.php:67 src/Core/SystemStatus.php:88
+msgid "Available"
+msgstr ""
+
+#: src/Core/SystemStatus.php:67
+msgid "Unavailable: keyword search fallback in use"
+msgstr ""
+
+#: src/Core/SystemStatus.php:71
+msgid "Key encryption"
+msgstr ""
+
+#: src/Core/SystemStatus.php:72
+msgid "libsodium, BOLTCHAT_ENCRYPTION_KEY"
+msgstr ""
+
+#: src/Core/SystemStatus.php:72
+msgid "libsodium, key derived from WordPress salts"
+msgstr ""
+
+#: src/Core/SystemStatus.php:76 assets/admin/admin.js:769
+msgid "Background jobs"
+msgstr ""
+
+#: src/Core/SystemStatus.php:77
+msgid "Server cron (WP-Cron disabled)"
+msgstr ""
+
+#: src/Core/SystemStatus.php:77
+msgid "WP-Cron (traffic-triggered)"
+msgstr ""
+
+#: src/Core/SystemStatus.php:77
+msgid " · %1$d queued, %2$d failed"
+msgstr ""
+
+#: src/Core/SystemStatus.php:79
+msgid "Jobs are more than 10 minutes overdue. Set up a real server cron (see Help)."
+msgstr ""
+
+#: src/Core/SystemStatus.php:82
+msgid "Private upload folder"
+msgstr ""
+
+#: src/Core/SystemStatus.php:83
+msgid "Protected"
+msgstr ""
+
+#: src/Core/SystemStatus.php:83
+msgid "Missing protection files"
+msgstr ""
+
+#: src/Core/SystemStatus.php:83
+msgid "Not created yet"
+msgstr ""
+
+#: src/Core/SystemStatus.php:87
+msgid "PDF text extraction"
+msgstr ""
+
+#: src/Core/SystemStatus.php:88
+msgid "Not bundled in this build"
+msgstr ""
+
+#: src/Core/SystemStatus.php:92
+msgid "REST API for visitors"
+msgstr ""
+
+#: src/Core/SystemStatus.php:93
+msgid "Could not check"
+msgstr ""
+
+#: src/Core/SystemStatus.php:93
+msgid "Reachable"
+msgstr ""
+
+#: src/Core/SystemStatus.php:93
+msgid "Blocked for guests"
+msgstr ""
+
+#: src/Core/SystemStatus.php:95
+msgid "A security or performance plugin is blocking the REST API for logged-out visitors. Allow the boltchat/v1 namespace."
+msgstr ""
+
+#: src/Core/SystemStatus.php:99
+msgid "On (turn off on live sites)"
+msgstr ""
+
+#: src/Core/SystemStatus.php:99 assets/admin/admin.js:741
+msgid "Off"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:104
+msgid "Close chat"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:105
+msgid "Minimise chat"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:106
+msgid "Start a new chat"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:107
+msgid "Delete my chat"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:108 assets/admin/admin.js:1036
+msgid "Website assistant · online"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:109 assets/admin/admin.js:1049
+msgid "Ask a question…"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:110
+msgid "Ask a follow-up…"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:111
+msgid "Send message"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:112
+msgid "Popular questions"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:113
+msgid "is typing"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:114 assets/admin/admin.js:441
+msgid "Helpful"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:115 assets/admin/admin.js:441
+msgid "Not helpful"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:116
+msgid "Thanks for the feedback!"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:117
+msgid "Try again"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:119
+msgid "You're offline. Check your connection and try again."
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:120
+msgid "Your previous chat expired, so this is a new one."
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:121 assets/admin/admin.js:518
+msgid "Sources"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:122
+msgid "more"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:123 assets/admin/admin.js:1198 assets/admin/admin.js:1255
+msgid "Privacy"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:124 assets/admin/admin.js:1050
+msgid "Powered by BoltChat"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:125
+msgid "Shift + Enter for a new line"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:126
+msgid "Your chat was deleted."
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:127
+msgid "Delete this chat from the server? This cannot be undone."
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:128
+msgid "What was missing? (optional)"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:129
+msgid "Send"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:130
+msgid "You"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:131
+msgid "characters left"
+msgstr ""
+
+#: src/Frontend/WidgetConfig.php:77
+msgid "Your messages are processed by Google Gemini to generate answers."
+msgstr ""
+
+#: src/Frontend/WidgetLoader.php:100 src/Frontend/WidgetConfig.php:103
+msgid "Open chat"
+msgstr ""
+
+#: src/Health/SiteHealth.php:34
+msgid "BoltChat AI"
+msgstr ""
+
+#: src/Health/SiteHealth.php:55
+msgid "BoltChat AI is working correctly"
+msgstr ""
+
+#: src/Health/SiteHealth.php:55
+msgid "BoltChat AI needs attention"
+msgstr ""
+
+#: src/Health/SiteHealth.php:61
+msgid "Tables, search index, background jobs and the visitor REST API look fine."
+msgstr ""
+
+#: src/Health/SiteHealth.php:62
+msgid "Open BoltChat Help"
+msgstr ""
+
+#: src/Privacy/Privacy.php:105
+msgid "Chat conversations"
+msgstr ""
+
+#: src/Privacy/Privacy.php:109 assets/admin/admin.js:398
+msgid "Started"
+msgstr ""
+
+#: src/Privacy/Privacy.php:113 assets/admin/admin.js:399
+msgid "Page"
+msgstr ""
+
+#: src/Privacy/Privacy.php:117
+msgid "Transcript"
+msgstr ""
+
+#: src/Privacy/Privacy.php:162
+msgid "Suggested text for the chat assistant. Edit it to match your settings."
+msgstr ""
+
+#: src/Privacy/Privacy.php:163
+msgid "Suggested text:"
+msgstr ""
+
+#: src/Privacy/Privacy.php:164
+msgid "Our website has a chat assistant. When you use it, we store your messages, the assistant's replies, the page you were on, the time, any feedback you give and, if you are logged in, your user account. A random token in your browser's local storage links your chats to you; we store only a scrambled (hashed) version of it, and optionally a scrambled, daily-changing version of your IP address to prevent abuse."
+msgstr ""
+
+#: src/Privacy/Privacy.php:165
+msgid "To answer, your message, the recent messages of the same conversation and relevant excerpts from this website are sent to Google (Gemini API), which processes them under Google's Gemini API terms. We do not send your IP address, email address or account details to Google."
+msgstr ""
+
+#: src/Privacy/Privacy.php:166
+msgid "Chats are deleted automatically after the retention period set by the site owner. You can delete your current chat at any time with \"Delete my chat\" in the chat window. Logged-in users can request an export or erasure of their chats through our privacy request process."
+msgstr ""
+
+#: src/Privacy/Privacy.php:39 src/Privacy/Privacy.php:53
+msgid "BoltChat AI conversations"
+msgstr ""
+
+#: src/REST/AdminController.php:184
+msgid "That does not look like an API key."
+msgstr ""
+
+#: src/REST/AdminController.php:225
+msgid "Too many tests. Wait a minute."
+msgstr ""
+
+#: src/REST/AdminController.php:306 src/REST/AdminController.php:375
+msgid "Source not found."
+msgstr ""
+
+#: src/REST/AdminController.php:324 src/REST/AdminController.php:383
+msgid "Title and text are both required."
+msgstr ""
+
+#: src/REST/AdminController.php:327
+msgid "Text is too long (100,000 characters max)."
+msgstr ""
+
+#: src/REST/AdminController.php:363
+msgid "Unknown source type."
+msgstr ""
+
+#: src/REST/AdminController.php:378
+msgid "Only FAQ, text and policy entries can be edited."
+msgstr ""
+
+#: src/REST/AdminController.php:438
+msgid "Unknown action."
+msgstr ""
+
+#: src/REST/AdminController.php:480
+msgid "Too many uploads this hour."
+msgstr ""
+
+#: src/REST/AdminController.php:485
+msgid "No file was received."
+msgstr ""
+
+#: src/REST/AdminController.php:493
+msgid "The file could not be stored."
+msgstr ""
+
+#: src/REST/AdminController.php:513
+msgid "Only .txt and .pdf files are supported."
+msgstr ""
+
+#: src/REST/AdminController.php:516
+msgid "Files must be under 10 MB."
+msgstr ""
+
+#: src/REST/AdminController.php:519
+msgid "PDF support is not available in this build."
+msgstr ""
+
+#: src/REST/AdminController.php:529
+msgid "That file is not a valid PDF."
+msgstr ""
+
+#: src/REST/AdminController.php:533 src/REST/AdminController.php:536
+msgid "That file is not plain text."
+msgstr ""
+
+#: src/REST/AdminController.php:557
+msgid "A crawl is already running."
+msgstr ""
+
+#: src/REST/AdminController.php:635
+msgid "Conversation not found."
+msgstr ""
+
+#: src/REST/ErrorResponder.php:55 src/Frontend/WidgetConfig.php:118
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/REST/PublicController.php:188
+msgid "Sorry, something went wrong starting the chat."
+msgstr ""
+
+#: src/REST/PublicController.php:195
+msgid "Too many new chats from your network. Please try again later."
+msgstr ""
+
+#: src/REST/PublicController.php:224 src/REST/PublicController.php:258 src/REST/PublicController.php:288 src/REST/PublicController.php:308
+msgid "Your chat session expired."
+msgstr ""
+
+#: src/REST/PublicController.php:313
+msgid "That message could not be found."
+msgstr ""
+
+#: src/REST/PublicController.php:326
+msgid "The assistant is not available right now."
+msgstr ""
+
+#: templates/admin/screen.php:19
+msgid "BoltChat sections"
+msgstr ""
+
+#: templates/admin/screen.php:41
+msgid "BoltChat AI screens need JavaScript."
+msgstr ""
